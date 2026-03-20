@@ -1,0 +1,7 @@
+{
+  "name": "ServeNest",
+  "description": "A production-ready full-stack food ordering platform with customer, admin, and delivery partner roles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
